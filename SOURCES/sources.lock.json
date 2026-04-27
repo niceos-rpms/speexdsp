@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "speexdsp-1.2.1.tar.gz",
+      "gost12": "2a51e1b712d83cecfd364e78548fc96cf56b095198a4890828b210cad5ec301d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "speexdsp-1.2.1.tar.gz",
+      "remote_url": "http://downloads.xiph.org/releases/speex/speexdsp-1.2.1.tar.gz",
+      "sha256": "8c777343e4a6399569c72abc38a95b24db56882c83dbdb6c6424a5f4aeb54d3d",
+      "size": 922584,
+      "token": "http://downloads.xiph.org/releases/speex/speexdsp-1.2.1.tar.gz",
+      "wanted": "speexdsp-1.2.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "speexdsp",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.2.1-1",
+    "name": "speexdsp",
+    "release": "1",
+    "version": "1.2.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "speexdsp.spec",
+    "gost12": "a8e9454891f6b672db6c53e284fcfbba9275dd98e260bb6b48cc82f2bab6e5c1",
+    "preprocessed_sha256": "a4dfbdc57a45817ccb2ea5cd83455bc3b01a60f09cda6cc746860c03c5e934c0",
+    "sha256": "a97e343c8a6c358997ada0f09e76c52c3b051fa3bf1621e7dcbb640eded410e9"
+  }
+}
